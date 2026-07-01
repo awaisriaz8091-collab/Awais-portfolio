@@ -26,8 +26,8 @@ body {
 }
 
 .font-display {
-  font-family: 'Cal Sans', 'Inter', sans-serif;
-  letter-spacing: -0.02em;
+  font-family: 'Inter', sans-serif;
+  letter-spacing: 0;
 }
 
 ::selection {

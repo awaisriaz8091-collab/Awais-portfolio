@@ -69,26 +69,85 @@ export interface Experience {
 
 export const EXPERIENCES: Experience[] = [
   {
-    company: 'Devsinc',
-    role: 'Software Quality Assurance Engineer',
-    duration: 'Jul 2024 — Present',
+    company: 'Evolverstech',
+    role: 'SQA Engineer',
+    duration: 'Dec 2025 — May 2026',
     location: 'Lahore, Pakistan',
     responsibilities: [
-      'Perform manual functional, regression, and smoke testing across web and mobile applications.',
-      'Write, review, and execute detailed test cases based on product requirements and user stories.',
-      'Conduct API testing using Postman to validate REST endpoints, status codes, and response schemas.',
-      'Log, track, and verify defects in Jira, collaborating closely with developers for timely resolution.',
-      'Participate in sprint planning, grooming, and daily stand-ups within an Agile workflow.',
+      'Designed and executed 80–100 test cases across multiple web applications.',
+      'Performed manual functional, regression, smoke, and UI testing.',
+      'Validated complex end-to-end workflows and third-party integrations.',
+      'Reported and tracked defects using Trello while collaborating closely with developers.',
+      'Ensured application quality before production releases through structured testing.',
     ],
     achievements: [
-      'Identified and reported 200+ defects across multiple releases, improving overall product stability.',
-      'Reduced production-escaping defects by maintaining rigorous regression test cycles.',
-      'Contributed to faster release cycles through organized test execution and clear bug documentation.',
+      'Identified and reported 50+ defects per release cycle.',
+      'Improved application stability through comprehensive regression testing.',
+      'Contributed to smoother release cycles by validating critical workflows.',
     ],
-    technologies: ['Manual Testing', 'Postman', 'Jira', 'API Testing', 'Regression Testing', 'Agile'],
+    technologies: [
+      'Manual Testing',
+      'Regression Testing',
+      'UI Testing',
+      'Trello',
+      'API Testing',
+      'End-to-End Testing',
+    ],
+  },
+
+  {
+    company: 'Horizam-tech',
+    role: 'Jr. SQA Engineer',
+    duration: 'Mar 2025 — Nov 2025',
+    location: 'Lahore, Pakistan',
+    responsibilities: [
+      'Conducted manual testing across web and mobile applications (iOS & Android).',
+      'Designed and executed 70+ functional and regression test cases.',
+      'Performed smoke, sanity, and regression testing after every build.',
+      'Worked closely with cross-functional teams to resolve software defects.',
+      'Participated in requirement analysis and early defect identification.',
+    ],
+    achievements: [
+      'Maintained consistent product quality across multiple releases.',
+      'Improved testing efficiency through structured test execution.',
+      'Helped reduce production defects with early-stage testing.',
+    ],
+    technologies: [
+      'Manual Testing',
+      'Regression Testing',
+      'Smoke Testing',
+      'Sanity Testing',
+      'Postman',
+      'Jira',
+      'Mobile Testing',
+    ],
+  },
+
+  {
+    company: 'Service Providers.pk',
+    role: 'SQA Intern',
+    duration: 'Dec 2024 — Feb 2025',
+    location: 'Lahore, Pakistan',
+    responsibilities: [
+      'Performed manual testing on ERP modules including attendance, client management, and guard management.',
+      'Designed and executed functional and regression test cases.',
+      'Reported software defects and verified fixes.',
+      'Worked with the QA team to improve system quality before releases.',
+    ],
+    achievements: [
+      'Tested 15+ ERP modules successfully.',
+      'Designed and executed 20+ test cases.',
+      'Contributed to improved ERP system stability through continuous testing.',
+    ],
+    technologies: [
+      'Manual Testing',
+      'ERP Testing',
+      'Regression Testing',
+      'Bug Reporting',
+      'Postman',
+    ],
   },
 ];
-
 export interface Project {
   name: string;
   category: string;

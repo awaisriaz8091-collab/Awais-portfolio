@@ -1,4 +1,4 @@
-import { useLenis } from './hooks/useLenis';
+//import { useLenis } from './hooks/useLenis';
 import { MouseGlow } from './components/MouseGlow';
 import { Navbar } from './components/Navbar';
 import { Hero } from './sections/Hero';
@@ -14,7 +14,7 @@ import { Contact } from './sections/Contact';
 import { Footer } from './sections/Footer';
 
 function App() {
-  useLenis();
+ // useLenis();
 
   return (
     <div className="relative min-h-screen bg-bg text-ink">
