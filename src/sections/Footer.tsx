@@ -44,7 +44,7 @@ export function Footer() {
 
         <div className="mt-8 border-t border-black/5 pt-6 text-center">
           <p className="text-xs text-neutral-400">
-            © {new Date().getFullYear()} {PROFILE.name}. Built with React, TypeScript & Tailwind CSS.
+            © {new Date().getFullYear()} {PROFILE.name}. © 2026 Awais Riaz. All Rights Reserved.
           </p>
         </div>
       </div>
