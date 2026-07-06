@@ -29,8 +29,8 @@ export const ABOUT = {
   education: [
     {
       degree: 'Bachelor of Computer Science (BSCS)',
-      institution: 'University of the Punjab, Lahore',
-      period: '2021 — 2025',
+      institution: 'National College Of Business Adminstration & Economics (NCBA&E), Lahore',
+      period: 'Oct 2020 — Feb 2025',
     },
   ],
   journey: [
