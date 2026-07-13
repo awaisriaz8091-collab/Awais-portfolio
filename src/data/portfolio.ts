@@ -186,62 +186,167 @@ export const PROJECTS: Project[] = [
       'Reduced post-release hotfixes through thorough regression coverage',
     ],
   },
-  {
-    name: 'Healthcare Appointment System',
-    category: 'Web & API Testing',
-    overview:
-      'A healthcare scheduling platform enabling patients to book, reschedule, and cancel appointments with doctors. Required careful validation of time slots, notifications, and role-based access.',
-    testingScope: [
-      'Appointment booking, rescheduling, and cancellation flows',
-      'Role-based access testing for patient, doctor, and admin accounts',
-      'API testing for appointment, availability, and notification endpoints',
-      'Validation of email and in-app notification triggers',
-    ],
-    responsibilities: [
-      'Designed and executed test cases for booking and availability logic',
-      'Tested REST APIs in Postman, validating status codes and response payloads',
-      'Reported defects with clear steps, expected vs. actual results, and severity',
-    ],
-    challenges: [
-      'Testing timezone-sensitive scheduling logic across user roles',
-      'Verifying notification delivery under varying network conditions',
-    ],
-    tools: ['Postman', 'Jira', 'REST APIs', 'Browser DevTools'],
-    results: [
-      'Ensured accurate appointment scheduling with zero critical defects in production',
-      'Improved confidence in release quality through structured regression cycles',
-    ],
-  },{
+ {
+  name: 'Travel Booking Platform (Netherlands-Based)',
+  category: 'Web Application & API Testing',
+  overview:
+    'An international travel booking platform serving European markets. The platform allows users to search, book, and manage hotels, flights, and transport services while integrating with multiple third-party providers.',
+  testingScope: [
+    'End-to-end hotel, flight, and transport booking workflows',
+    'Third-party API integration validation',
+    'Booking lifecycle and payment validation',
+    'Regression and exploratory testing',
+    'Cross-browser functional testing',
+  ],
+  responsibilities: [
+    'Executed end-to-end manual testing across complete booking workflows.',
+    'Validated third-party API integrations using Postman.',
+    'Designed and executed functional and regression test cases.',
+    'Reported and tracked defects in collaboration with developers.',
+    'Verified bug fixes before production releases.',
+  ],
+  challenges: [
+    'Testing multiple third-party service integrations.',
+    'Validating booking consistency across different providers.',
+    'Ensuring pricing and booking accuracy throughout the booking lifecycle.',
+  ],
+  tools: [
+    'Postman',
+    'Manual Testing',
+    'API Testing',
+    'Browser DevTools',
+    'Bug Reporting',
+  ],
+  results: [
+    'Identified critical pre-production defects before release.',
+    'Improved booking reliability and customer experience.',
+    'Validated seamless integration between external travel services.',
+  ],
+},
+
+{
+  name: 'ERP – Security Guard Management System',
+  category: 'ERP Web Application Testing',
+  overview:
+    'An ERP solution designed to manage security guard operations including attendance, client management, leave policies, role-based access, and operational workflows.',
+  testingScope: [
+    'Guard Management',
+    'Attendance Management',
+    'Client Management',
+    'Leave Management',
+    'Role-based Access Control',
+    'Regression Testing',
+    'Functional Testing',
+  ],
+  responsibilities: [
+    'Tested more than 15 ERP modules.',
+    'Prepared and executed functional and regression test cases.',
+    'Validated business workflows and user permissions.',
+    'Reported bugs and verified fixes after deployment.',
+    'Collaborated with developers during defect resolution.',
+  ],
+  challenges: [
+    'Testing interconnected ERP modules.',
+    'Validating role-based permissions across multiple users.',
+    'Maintaining data consistency throughout the system.',
+  ],
+  tools: [
+    'Manual Testing',
+    'Postman',
+    'Bug Reporting',
+    'Regression Testing',
+    'Browser DevTools',
+  ],
+  results: [
+    'Improved ERP system stability before production.',
+    'Reduced production defects through comprehensive regression testing.',
+    'Ensured reliable business workflow execution.',
+  ],
+},
+{
+  name: 'Ride Booking Mobile App (Limo 911)',
+  category: 'Mobile Application Testing (iOS & Android)',
+  overview:
+    'Limo 911 is a ride-booking mobile application that enables users to book rides, select vehicles, manage trips, and track bookings across iOS and Android platforms.',
+  testingScope: [
+    'Ride booking workflows',
+    'Vehicle selection',
+    'Trip management',
+    'UI/UX validation',
+    'Functional Testing',
+    'Regression Testing',
+    'Cross-device Testing',
+  ],
+  responsibilities: [
+    'Performed manual testing on both Android and iOS applications.',
+    'Executed functional, UI, and usability testing.',
+    'Validated ride booking and vehicle selection workflows.',
+    'Reported defects with detailed reproduction steps.',
+    'Verified resolved issues before production deployment.',
+  ],
+  challenges: [
+    'Testing multiple ride booking scenarios.',
+    'Validating application behavior across Android and iOS devices.',
+    'Ensuring consistent user experience on different screen sizes.',
+  ],
+  tools: [
+    'Manual Testing',
+    'Android',
+    'iOS',
+    'Bug Reporting',
+    'BrowserStack',
+  ],
+  results: [
+    'Identified multiple edge-case defects before release.',
+    'Improved booking stability and overall mobile user experience.',
+    'Enhanced application quality through comprehensive regression testing.',
+  ],
+},
+
+{
   name: 'VLinq E-Commerce Platform',
   category: 'E-Commerce Web Application Testing',
   overview:
-    'Tested the VLink E-Commerce Platform, a multi-vendor solution that enables businesses to create and manage online stores similar to Shopify. Validated core e-commerce workflows, store management features, and platform stability.',
+    'VLinq Store is a multi-vendor e-commerce platform that allows businesses to create and manage online stores similar to Shopify. The platform includes store management, product management, order processing, inventory control, and payment workflows.',
   testingScope: [
-    'Store creation and configuration',
-    'Product management',
-    'Category and inventory management',
-    'Order management workflow',
-    'User authentication and role-based access',
-    'UI and cross-browser testing',
+    'Store Creation & Configuration',
+    'Product Management',
+    'Inventory Management',
+    'Order Processing',
+    'Checkout & Payment Flow',
+    'User Authentication',
+    'Role-based Access',
+    'Regression Testing',
+    'API Validation',
   ],
   responsibilities: [
-    'Prepared and executed manual test cases',
-    'Performed smoke, regression, and exploratory testing',
-    'Reported and verified defects with developers',
-    'Validated APIs using Postman',
+    'Performed end-to-end testing of complete e-commerce workflows.',
+    'Validated store creation, product management, and inventory modules.',
+    'Executed checkout and payment flow testing.',
+    'Performed smoke, functional, regression, and exploratory testing.',
+    'Validated REST APIs using Postman.',
+    'Collaborated with developers to verify fixes before release.',
   ],
   challenges: [
-    'Testing multiple store configurations',
-    'Validating different user roles and permissions',
-    'Ensuring consistency across modules',
+    'Testing multiple store configurations.',
+    'Validating complete checkout and payment lifecycle.',
+    'Ensuring data consistency across stores and user roles.',
   ],
-  tools: ['Postman', 'Jira', 'REST APIs', 'Browser DevTools'],
+  tools: [
+    'Postman',
+    'Jira',
+    'REST APIs',
+    'Browser DevTools',
+    'Manual Testing',
+  ],
   results: [
-    'Identified critical functional issues before production release',
-    'Improved overall platform quality and user experience',
+    'Identified critical functional defects before production deployment.',
+    'Improved overall platform stability and user experience.',
+    'Ensured reliable order processing and payment workflows.',
   ],
-},
+}
 ];
+
 
 export interface SkillGroup {
   title: string;
