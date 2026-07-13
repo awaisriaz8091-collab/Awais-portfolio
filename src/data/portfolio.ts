@@ -16,7 +16,7 @@ export const PROFILE = {
   tagline: 'Quality-driven engineer ensuring reliable software through rigorous testing.',
   email: 'awaisriaz.sqa@gmail.com',
   location: 'Lahore, Pakistan',
-  linkedin: 'https://www.linkedin.com/in/awais-riaz-sqa',
+  linkedin: 'https://www.linkedin.com/in/awais-riaz-281117229?utm_source=share_via&utm_content=profile&utm_medium=member_android',
   github: 'https://github.com/',
   photo: '/assets/images/ChatGPT_Image_Jun_27,_2026,_06_32_31_PM.png',
   resume: '/assets/documents/Awais_resume_(1).pdf',
@@ -211,33 +211,36 @@ export const PROJECTS: Project[] = [
       'Ensured accurate appointment scheduling with zero critical defects in production',
       'Improved confidence in release quality through structured regression cycles',
     ],
-  },
-  {
-    name: 'Internal Admin Dashboard',
-    category: 'Web Application Testing',
-    overview:
-      'An internal admin dashboard for managing users, content, and platform configuration. Tested CRUD operations, permissions, and data integrity across modules.',
-    testingScope: [
-      'CRUD operations for user and content management modules',
-      'Permission and role-based access validation',
-      'Data integrity testing for form submissions and imports',
-      'UI and usability testing across dashboard screens',
-    ],
-    responsibilities: [
-      'Created and executed test cases for each admin module',
-      'Performed API testing for admin endpoints using Postman',
-      'Collaborated with developers to reproduce and resolve complex issues',
-    ],
-    challenges: [
-      'Testing interdependent modules where changes in one affected others',
-      'Validating bulk data import and error handling scenarios',
-    ],
-    tools: ['Postman', 'Jira', 'Chrome DevTools', 'Spreadsheet'],
-    results: [
-      'Identified permission-related defects before release, improving security',
-      'Streamlined admin workflows by surfacing usability issues early',
-    ],
-  },
+  },{
+  name: 'VLinq E-Commerce Platform',
+  category: 'E-Commerce Web Application Testing',
+  overview:
+    'Tested the VLink E-Commerce Platform, a multi-vendor solution that enables businesses to create and manage online stores similar to Shopify. Validated core e-commerce workflows, store management features, and platform stability.',
+  testingScope: [
+    'Store creation and configuration',
+    'Product management',
+    'Category and inventory management',
+    'Order management workflow',
+    'User authentication and role-based access',
+    'UI and cross-browser testing',
+  ],
+  responsibilities: [
+    'Prepared and executed manual test cases',
+    'Performed smoke, regression, and exploratory testing',
+    'Reported and verified defects with developers',
+    'Validated APIs using Postman',
+  ],
+  challenges: [
+    'Testing multiple store configurations',
+    'Validating different user roles and permissions',
+    'Ensuring consistency across modules',
+  ],
+  tools: ['Postman', 'Jira', 'REST APIs', 'Browser DevTools'],
+  results: [
+    'Identified critical functional issues before production release',
+    'Improved overall platform quality and user experience',
+  ],
+},
 ];
 
 export interface SkillGroup {

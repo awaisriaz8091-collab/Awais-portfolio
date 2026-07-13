@@ -7,9 +7,7 @@ export function Footer() {
       <div className="mx-auto max-w-6xl px-6">
         <div className="flex flex-col items-center justify-between gap-6 sm:flex-row">
           <div className="text-center sm:text-left">
-            <a href="#hero" className="font-display text-lg font-semibold tracking-tight text-ink">
-              Awais<span className="text-accent">.</span>
-            </a>
+            
             <p className="mt-1 text-sm text-neutral-500">
               SQA Engineer · {PROFILE.location}
             </p>
@@ -44,7 +42,7 @@ export function Footer() {
 
         <div className="mt-8 border-t border-black/5 pt-6 text-center">
           <p className="text-xs text-neutral-400">
-            © {new Date().getFullYear()} {PROFILE.name}. © 2026 Awais Riaz. All Rights Reserved.
+            © {new Date().getFullYear()} {PROFILE.name}.
           </p>
         </div>
       </div>
